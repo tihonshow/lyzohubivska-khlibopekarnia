@@ -1,0 +1,36 @@
+---
+const viberNumber = "+380993887866";
+const viberHref = `viber://chat?number=%2B${viberNumber.replace("+", "")}`;
+const telHref = `tel:${viberNumber}`;
+---
+
+<section id="partnership" class="relative overflow-hidden py-16 sm:py-20">
+  <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+    <div class="relative overflow-hidden rounded-[2.5rem] bg-coffee px-6 py-14 text-center shadow-xl sm:px-16 sm:py-16">
+      <div class="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-terracotta/20 blur-3xl" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-20 -left-16 h-64 w-64 rounded-full bg-teal/30 blur-3xl" aria-hidden="true"></div>
+
+      <p class="relative font-sans text-sm font-semibold tracking-[0.3em] text-terracotta uppercase">Співпраця</p>
+      <h2 class="relative mt-3 font-display text-4xl text-cream sm:text-5xl">Станьте нашим партнером</h2>
+      <p class="relative mx-auto mt-4 max-w-lg font-sans text-lg text-cream/80">
+        Зацікавлені у співпраці? Зв'яжіться з нами через Viber.
+      </p>
+
+      <div class="relative mt-8 flex flex-col items-center gap-3">
+        <a
+          href={viberHref}
+          class="inline-flex items-center gap-3 rounded-full bg-terracotta px-8 py-4 font-sans text-base font-bold tracking-wide text-cream shadow-lg transition-transform hover:scale-105"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true">
+            <path d="M12.05 2C6.5 2 2 6 2 11.2c0 2.9 1.4 5.5 3.6 7.3l-.9 3.5 3.8-1.6c1.1.4 2.3.6 3.55.6 5.55 0 10.05-4 10.05-9.2S17.6 2 12.05 2zm0 1.6c4.7 0 8.45 3.4 8.45 7.6s-3.75 7.6-8.45 7.6a9.2 9.2 0 01-3.3-.6l-.4-.15-2.1.9.5-1.95-.25-.35C6.9 15.4 5.6 13.5 5.6 11.2c0-4.2 2.85-7.6 6.45-7.6z"></path>
+          </svg>
+          СТАТИ ПАРТНЕРОМ
+        </a>
+        <p class="font-sans text-sm text-cream/60">
+          Немає Viber? Зателефонуйте:
+          <a href={telHref} class="font-semibold text-cream underline-offset-2 hover:underline">{viberNumber}</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,78 @@
+---
+const year = new Date().getFullYear();
+
+const navLinks = [
+  { href: "#catalog", label: "Асортимент" },
+  { href: "#delivery", label: "Доставка" },
+  { href: "#partnership", label: "Партнерам" },
+  { href: "#contacts", label: "Контакти" },
+];
+
+const phones = [
+  "+380974769812",
+  "+380967838533",
+  "+380683349460",
+  "+380964961312",
+  "+380978539724",
+  "+380965920159",
+];
+
+const tiktokUrl = "https://www.tiktok.com/@lyzohybivskapekarnya";
+const viberNumber = "+380993887866";
+const viberHref = `viber://chat?number=%2B${viberNumber.replace("+", "")}`;
+---
+
+<footer class="bg-coffee pt-14 pb-8 text-cream/80">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 md:grid-cols-4">
+      <div class="col-span-1 sm:col-span-2 md:col-span-1">
+        <img src={`${import.meta.env.BASE_URL}images/logo/logo-white.webp`} alt="Лизогубівська Хлібопекарня" class="h-20 w-20 object-contain" />
+        <p class="mt-3 font-display text-xl text-cream">Лизогубівська Хлібопекарня</p>
+        <p class="font-display text-lg text-terracotta">Ласощі з любов'ю</p>
+      </div>
+
+      <div>
+        <p class="font-sans text-xs font-semibold tracking-[0.25em] text-cream/50 uppercase">Навігація</p>
+        <ul class="mt-4 space-y-2">
+          {navLinks.map((link) => (
+            <li>
+              <a href={link.href} class="font-sans text-sm text-cream/75 hover:text-terracotta">{link.label}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div>
+        <p class="font-sans text-xs font-semibold tracking-[0.25em] text-cream/50 uppercase">Телефони</p>
+        <ul class="mt-4 space-y-2">
+          {phones.map((phone) => (
+            <li>
+              <a href={`tel:${phone}`} class="font-sans text-sm text-cream/75 hover:text-terracotta">{phone}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div>
+        <p class="font-sans text-xs font-semibold tracking-[0.25em] text-cream/50 uppercase">Соцмережі</p>
+        <ul class="mt-4 space-y-2">
+          <li>
+            <a href={tiktokUrl} target="_blank" rel="noopener noreferrer" class="font-sans text-sm text-cream/75 hover:text-terracotta">
+              TikTok
+            </a>
+          </li>
+        </ul>
+        <a
+          href={viberHref}
+          class="mt-5 inline-block rounded-full bg-terracotta px-5 py-2.5 font-sans text-xs font-bold tracking-wide text-cream shadow-md transition-transform hover:scale-105"
+        >
+          СТАТИ ПАРТНЕРОМ
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-12 border-t border-cream/10 pt-6 text-center font-sans text-xs text-cream/50">
+      © {year} Лизогубівська Хлібопекарня
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,70 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Лизогубівська Хлібопекарня — Ласощі з любов'ю",
+  description = "Лизогубівська Хлібопекарня: хліб, здоба, торти та випічка. Повний асортимент продукції з доставкою по Харкову.",
+} = Astro.props;
+
+const withBase = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
+
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const ogImageURL = new URL(withBase("/images/logo/favicon-512.png"), Astro.site);
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  name: "Лизогубівська Хлібопекарня",
+  slogan: "Ласощі з любов'ю",
+  url: Astro.site?.toString(),
+  logo: new URL(withBase("/images/logo/logo-color.webp"), Astro.site).toString(),
+  image: ogImageURL.toString(),
+  telephone: [
+    "+380974769812",
+    "+380967838533",
+    "+380683349460",
+    "+380964961312",
+    "+380978539724",
+    "+380965920159",
+  ],
+  sameAs: ["https://www.tiktok.com/@lyzohybivskapekarnya"],
+  areaServed: {
+    "@type": "City",
+    name: "Харків",
+  },
+};
+---
+
+<!doctype html>
+<html lang="uk">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		<link rel="canonical" href={canonicalURL} />
+
+		<link rel="icon" type="image/png" sizes="32x32" href={withBase("/images/logo/favicon-32.png")} />
+		<link rel="apple-touch-icon" href={withBase("/images/logo/apple-touch-icon.png")} />
+
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:image" content={ogImageURL} />
+		<meta property="og:url" content={canonicalURL} />
+		<meta property="og:locale" content="uk_UA" />
+		<meta name="twitter:card" content="summary" />
+
+		<meta name="generator" content={Astro.generator} />
+
+		<script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+	</head>
+	<body class="min-h-screen overflow-x-hidden bg-cream text-coffee">
+		<slot />
+	</body>
+</html>

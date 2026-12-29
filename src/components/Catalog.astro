@@ -1,0 +1,195 @@
+---
+import catalog from "../data/catalog.json";
+import ProductCard from "./ProductCard.astro";
+
+const base = import.meta.env.BASE_URL;
+const withBase = (path: string) => `${base}${path.replace(/^\//, "")}`;
+
+const totalCount = catalog.reduce((sum, cat) => sum + cat.items.length, 0);
+---
+
+<section id="catalog" class="relative py-16 sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="font-sans text-sm font-semibold tracking-[0.3em] text-terracotta uppercase">Асортимент</p>
+      <h2 class="mt-2 font-display text-4xl text-coffee sm:text-5xl">Наша продукція</h2>
+      <p class="mt-3 font-sans text-coffee/70">
+        {totalCount} позицій у {catalog.length} категоріях — від хліба щоденного до святкових тортів.
+      </p>
+    </div>
+
+    <!-- category chips -->
+    <div
+      id="category-nav"
+      class="sticky top-16 z-30 -mx-4 mt-10 flex gap-2 overflow-x-auto bg-cream/95 px-4 py-3 backdrop-blur-sm sm:top-20 sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:rounded-full sm:border sm:border-coffee/10 sm:px-3 sm:shadow-sm"
+    >
+      <button
+        type="button"
+        class="category-chip is-active shrink-0 rounded-full px-4 py-2 font-sans text-sm font-semibold whitespace-nowrap transition-colors"
+        data-filter="all"
+      >
+        Всі ({totalCount})
+      </button>
+      {catalog.map((cat) => (
+        <button
+          type="button"
+          class="category-chip shrink-0 rounded-full px-4 py-2 font-sans text-sm font-semibold whitespace-nowrap transition-colors"
+          data-filter={cat.slug}
+        >
+          {cat.name} ({cat.items.length})
+        </button>
+      ))}
+    </div>
+
+    <!-- catalog sections -->
+    <div id="catalog-sections" class="mt-10 space-y-16">
+      {catalog.map((cat) => (
+        <section id={`cat-${cat.slug}`} class="catalog-section scroll-mt-36" data-category={cat.slug}>
+          <h3 class="mb-5 font-display text-2xl text-terracotta sm:text-3xl">{cat.name}</h3>
+          <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-5">
+            {cat.items.map((item) => (
+              <ProductCard
+                image={withBase(item.image)}
+                imageThumb={withBase(item.imageThumb)}
+                name={item.name}
+                subtitle={item.subtitle}
+                weight={item.weight}
+              />
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+  </div>
+
+  <!-- lightbox -->
+  <div
+    id="lightbox"
+    class="fixed inset-0 z-[100] hidden items-center justify-center bg-coffee/80 p-4 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Перегляд фото товару"
+  >
+    <button
+      id="lightbox-close"
+      type="button"
+      aria-label="Закрити"
+      class="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full bg-cream/90 text-coffee shadow-lg sm:right-8 sm:top-8"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+    <div class="flex max-h-[85vh] w-full max-w-lg flex-col items-center gap-4">
+      <img id="lightbox-img" src="" alt="" class="max-h-[60vh] w-auto rounded-3xl bg-white/50 object-contain shadow-2xl" />
+      <div class="text-center">
+        <p id="lightbox-name" class="font-sans text-lg font-semibold text-cream"></p>
+        <p id="lightbox-subtitle" class="font-sans text-sm text-cream/80"></p>
+        <p id="lightbox-weight" class="mt-1 inline-block rounded-full bg-terracotta px-3 py-1 font-sans text-xs font-semibold text-cream"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .category-chip {
+    background-color: color-mix(in srgb, var(--color-cream-dark) 70%, white);
+    color: var(--color-coffee);
+  }
+  .category-chip.is-active {
+    background-color: var(--color-terracotta);
+    color: var(--color-cream);
+  }
+  .catalog-section.is-hidden {
+    display: none;
+  }
+</style>
+
+<script>
+  import { gsap } from "gsap";
+
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const chips = Array.from(document.querySelectorAll<HTMLButtonElement>(".category-chip"));
+  const sections = Array.from(document.querySelectorAll<HTMLElement>(".catalog-section"));
+
+  function applyFilter(filter: string, { scroll = true }: { scroll?: boolean } = {}) {
+    chips.forEach((chip) => chip.classList.toggle("is-active", chip.dataset.filter === filter));
+
+    const toShow = sections.filter((s) => filter === "all" || s.dataset.category === filter);
+    const toHide = sections.filter((s) => !(filter === "all" || s.dataset.category === filter));
+
+    const finish = () => {
+      toHide.forEach((s) => s.classList.add("is-hidden"));
+      toShow.forEach((s) => s.classList.remove("is-hidden"));
+      if (!reduceMotion) {
+        gsap.fromTo(toShow, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35, stagger: 0.04, ease: "power2.out" });
+      }
+    };
+
+    if (reduceMotion || toHide.length === 0) {
+      finish();
+    } else {
+      gsap.to(toHide, {
+        opacity: 0,
+        duration: 0.2,
+        onComplete: finish,
+      });
+    }
+
+    if (scroll) {
+      document.getElementById("category-nav")?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+    }
+  }
+
+  chips.forEach((chip) => {
+    chip.addEventListener("click", () => applyFilter(chip.dataset.filter ?? "all"));
+  });
+
+  // lightbox
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightbox-img") as HTMLImageElement | null;
+  const lightboxName = document.getElementById("lightbox-name");
+  const lightboxSubtitle = document.getElementById("lightbox-subtitle");
+  const lightboxWeight = document.getElementById("lightbox-weight");
+
+  function openLightbox(card: HTMLElement) {
+    if (!lightbox || !lightboxImg) return;
+    lightboxImg.src = card.dataset.image ?? "";
+    lightboxImg.alt = card.dataset.name ?? "";
+    if (lightboxName) lightboxName.textContent = card.dataset.name ?? "";
+    if (lightboxSubtitle) lightboxSubtitle.textContent = card.dataset.subtitle ?? "";
+    if (lightboxWeight) {
+      const w = card.dataset.weight ?? "";
+      lightboxWeight.textContent = w;
+      lightboxWeight.style.display = w ? "inline-block" : "none";
+    }
+    lightbox.classList.remove("hidden");
+    lightbox.classList.add("flex");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox() {
+    lightbox?.classList.add("hidden");
+    lightbox?.classList.remove("flex");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll<HTMLElement>(".product-card").forEach((card) => {
+    card.addEventListener("click", () => openLightbox(card));
+  });
+
+  document.getElementById("lightbox-close")?.addEventListener("click", closeLightbox);
+  lightbox?.addEventListener("click", (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeLightbox();
+  });
+
+  // deep-link support: #cat-<slug> on load
+  const hash = window.location.hash.replace("#cat-", "");
+  if (hash && sections.some((s) => s.dataset.category === hash)) {
+    applyFilter(hash, { scroll: false });
+  }
+</script>

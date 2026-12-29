@@ -1,0 +1,160 @@
+---
+const base = import.meta.env.BASE_URL;
+const heroImages = {
+  cake: `${base}images/products/torty/tort-nizhnist.webp`,
+  bread: `${base}images/products/khlib/bahet.webp`,
+  croissant: `${base}images/products/briosh-ta-vypichka/kruasan-z-shynkoiu-ta-syrom.webp`,
+};
+---
+
+<section id="top" class="hero relative isolate overflow-hidden pt-28 pb-16 sm:pt-32 md:pb-24">
+  <!-- soft decorative backdrop -->
+  <div class="pointer-events-none absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
+    <div class="hero-blob absolute -right-32 -top-24 h-[32rem] w-[32rem] rounded-full bg-cream-dark/70 blur-2xl"></div>
+    <div class="hero-blob-2 absolute -left-24 bottom-0 h-80 w-80 rounded-full bg-mint/60 blur-2xl"></div>
+  </div>
+
+  <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 md:grid-cols-2 md:gap-8 lg:px-8">
+    <!-- text column -->
+    <div class="hero-text relative z-10 flex flex-col items-center gap-5 text-center md:items-start md:text-left">
+      <p class="hero-eyebrow font-sans text-sm font-semibold tracking-[0.3em] text-terracotta uppercase">
+        Лизогубівська Хлібопекарня
+      </p>
+
+      <h1 class="hero-title font-display text-4xl leading-tight text-coffee sm:text-5xl md:text-6xl">
+        Смак, який об'єднує
+      </h1>
+
+      <p class="hero-sub max-w-md font-sans text-base text-coffee/75 sm:text-lg">
+        Відкрийте для себе асортимент нашої продукції
+      </p>
+
+      <div class="hero-ctas flex flex-col gap-3 pt-2 sm:flex-row">
+        <a
+          href="#catalog"
+          class="rounded-full bg-terracotta px-7 py-3.5 text-center font-sans text-sm font-bold tracking-wide text-cream shadow-lg shadow-terracotta/20 transition-transform hover:scale-105"
+        >
+          ПЕРЕГЛЯНУТИ АСОРТИМЕНТ
+        </a>
+        <a
+          href="#contacts"
+          class="rounded-full border-2 border-coffee/15 bg-transparent px-7 py-3.5 text-center font-sans text-sm font-bold tracking-wide text-coffee transition-colors hover:border-terracotta hover:text-terracotta"
+        >
+          ЗВ'ЯЗАТИСЯ З НАМИ
+        </a>
+      </div>
+
+      <p class="hero-tagline pt-3 font-display text-2xl text-terracotta/90">Ласощі з любов'ю</p>
+    </div>
+
+    <!-- desktop layered visual composition -->
+    <div class="hero-visual relative hidden h-[26rem] items-center justify-center md:flex lg:h-[30rem]">
+      <img
+        src={heroImages.bread}
+        alt=""
+        aria-hidden="true"
+        class="hero-img hero-img-bread absolute left-0 top-10 w-56 rotate-[-8deg] drop-shadow-xl lg:w-64"
+        width="300"
+        height="210"
+        loading="eager"
+      />
+      <img
+        src={heroImages.cake}
+        alt=""
+        aria-hidden="true"
+        class="hero-img hero-img-cake relative z-10 w-64 rotate-[4deg] rounded-[2rem] drop-shadow-2xl lg:w-72"
+        width="320"
+        height="320"
+        loading="eager"
+      />
+      <img
+        src={heroImages.croissant}
+        alt=""
+        aria-hidden="true"
+        class="hero-img hero-img-croissant absolute bottom-4 right-0 w-48 rotate-[10deg] drop-shadow-xl lg:w-56"
+        width="260"
+        height="200"
+        loading="eager"
+      />
+    </div>
+
+    <!-- mobile: single hero image, simplified -->
+    <div class="hero-visual-mobile relative mx-auto flex h-56 w-56 items-center justify-center sm:h-64 sm:w-64 md:hidden">
+      <img
+        src={heroImages.cake}
+        alt=""
+        aria-hidden="true"
+        class="hero-img-mobile h-full w-full rounded-[2rem] object-cover drop-shadow-2xl"
+        width="280"
+        height="280"
+        loading="eager"
+      />
+    </div>
+  </div>
+</section>
+
+<script>
+  import { gsap } from "gsap";
+
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const selectors = {
+    blobs: ".hero-blob, .hero-blob-2",
+    eyebrow: ".hero-eyebrow",
+    title: ".hero-title",
+    sub: ".hero-sub",
+    ctas: ".hero-ctas > a",
+    tagline: ".hero-tagline",
+    desktopImgs: ".hero-visual .hero-img",
+    mobileImg: ".hero-img-mobile",
+  };
+
+  const allAnimated = [
+    selectors.blobs,
+    selectors.eyebrow,
+    selectors.title,
+    selectors.sub,
+    selectors.ctas,
+    selectors.tagline,
+    selectors.desktopImgs,
+    selectors.mobileImg,
+  ].join(", ");
+
+  if (reduceMotion) {
+    gsap.set(allAnimated, { opacity: 1, clearProps: "transform" });
+  } else {
+    gsap.set(selectors.blobs, { opacity: 0, scale: 0.85 });
+    gsap.set([selectors.eyebrow, selectors.title, selectors.sub, selectors.tagline], { opacity: 0, y: 24 });
+    gsap.set(selectors.ctas, { opacity: 0, y: 16 });
+    gsap.set(selectors.desktopImgs, { opacity: 0, scale: 0.8, y: 30 });
+    gsap.set(selectors.mobileImg, { opacity: 0, scale: 0.85, y: 20 });
+
+    const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
+
+    tl.to(selectors.blobs, { opacity: 1, scale: 1, duration: 1.1 })
+      .to(selectors.eyebrow, { opacity: 1, y: 0, duration: 0.6 }, "-=0.7")
+      .to(selectors.title, { opacity: 1, y: 0, duration: 0.7 }, "-=0.4")
+      .to(selectors.sub, { opacity: 1, y: 0, duration: 0.6 }, "-=0.4")
+      .to(selectors.ctas, { opacity: 1, y: 0, duration: 0.5, stagger: 0.12 }, "-=0.3")
+      .to(selectors.tagline, { opacity: 1, y: 0, duration: 0.5 }, "-=0.2")
+      .to(
+        selectors.desktopImgs,
+        { opacity: 1, scale: 1, y: 0, duration: 0.8, stagger: 0.15, ease: "back.out(1.4)" },
+        "-=0.9"
+      )
+      .to(selectors.mobileImg, { opacity: 1, scale: 1, y: 0, duration: 0.7, ease: "back.out(1.4)" }, "-=0.9");
+
+    // gentle idle float once entrance settles — desktop only
+    tl.add(() => {
+      document.querySelectorAll(selectors.desktopImgs).forEach((el, i) => {
+        gsap.to(el, {
+          y: "+=14",
+          duration: 2.6 + i * 0.4,
+          repeat: -1,
+          yoyo: true,
+          ease: "sine.inOut",
+        });
+      });
+    });
+  }
+</script>

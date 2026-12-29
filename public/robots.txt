@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tihonshow.github.io/lyzohubivska-khlibopekarnia/sitemap-index.xml

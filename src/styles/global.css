@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@import "@fontsource/pacifico/400.css";
+@import "@fontsource/montserrat/400.css";
+@import "@fontsource/montserrat/500.css";
+@import "@fontsource/montserrat/600.css";
+@import "@fontsource/montserrat/700.css";
+
+@theme {
+  /* core palette — from MASTER TASK §3 */
+  --color-cream: #faf5ec;       /* основной фон */
+  --color-cream-dark: #ede0cc;  /* вторичный фон */
+  --color-terracotta: #ec994a;  /* акцент: кнопки, CTA */
+  --color-coffee: #49372c;      /* основной текст */
+  --color-teal: #125c5c;        /* акцент из каталога — используется минимально */
+
+  /* secondary accents lifted from the original catalog's category pages,
+     used sparingly as small badges/highlights, never as full-section backgrounds */
+  --color-coral: #ff9999;
+  --color-peach: #ffd9c2;
+  --color-mint: #f2fafa;
+  --color-amber: #f58f0a;
+
+  --font-display: "Pacifico", cursive;
+  --font-sans: "Montserrat", sans-serif;
+
+  --radius-arch: 2rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-coffee);
+    font-family: var(--font-sans);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* the arched "card" silhouette repeated throughout the original catalog pages:
+   a rectangle with a rounded dome on top, used for product photo frames */
+.arch-top {
+  border-radius: 50% 50% 0 0 / 28% 28% 0 0;
+}

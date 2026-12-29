@@ -1,0 +1,1526 @@
+[
+  {
+    "name": "Хліб",
+    "slug": "khlib",
+    "items": [
+      {
+        "id": "khlib",
+        "name": "Хліб",
+        "subtitle": null,
+        "fullName": "Хліб",
+        "weight": "500 г",
+        "xref": 332,
+        "sourcePage": 2,
+        "image": "/images/products/khlib/khlib.webp",
+        "imageThumb": "/images/products/khlib/khlib-thumb.webp"
+      },
+      {
+        "id": "khlib-nariznyi",
+        "name": "Хліб нарізний",
+        "subtitle": null,
+        "fullName": "Хліб нарізний",
+        "weight": "500 г",
+        "xref": 333,
+        "sourcePage": 2,
+        "image": "/images/products/khlib/khlib-nariznyi.webp",
+        "imageThumb": "/images/products/khlib/khlib-nariznyi-thumb.webp"
+      },
+      {
+        "id": "khlib-slobazhanskyi",
+        "name": "Хліб “Слобажанський”",
+        "subtitle": null,
+        "fullName": "Хліб “Слобажанський”",
+        "weight": "700 г",
+        "xref": 353,
+        "sourcePage": 2,
+        "image": "/images/products/khlib/khlib-slobazhanskyi.webp",
+        "imageThumb": "/images/products/khlib/khlib-slobazhanskyi-thumb.webp"
+      },
+      {
+        "id": "bahet",
+        "name": "Багет",
+        "subtitle": null,
+        "fullName": "Багет",
+        "weight": "300 г",
+        "xref": 334,
+        "sourcePage": 2,
+        "image": "/images/products/khlib/bahet.webp",
+        "imageThumb": "/images/products/khlib/bahet-thumb.webp"
+      },
+      {
+        "id": "chasnykova-bulochka-z-zelenniu",
+        "name": "Часникова булочка",
+        "subtitle": "з зеленню",
+        "fullName": "Часникова булочка з зеленню",
+        "weight": "300 г",
+        "xref": 335,
+        "sourcePage": 2,
+        "image": "/images/products/khlib/chasnykova-bulochka-z-zelenniu.webp",
+        "imageThumb": "/images/products/khlib/chasnykova-bulochka-z-zelenniu-thumb.webp"
+      },
+      {
+        "id": "baton-chainyi",
+        "name": "Батон “Чайний”",
+        "subtitle": null,
+        "fullName": "Батон “Чайний”",
+        "weight": "400 г",
+        "xref": 354,
+        "sourcePage": 2,
+        "image": "/images/products/khlib/baton-chainyi.webp",
+        "imageThumb": "/images/products/khlib/baton-chainyi-thumb.webp"
+      },
+      {
+        "id": "baton-chainyi-nariznyi",
+        "name": "Батон “Чайний”",
+        "subtitle": "нарізний",
+        "fullName": "Батон “Чайний” нарізний",
+        "weight": "400 г",
+        "xref": 336,
+        "sourcePage": 2,
+        "image": "/images/products/khlib/baton-chainyi-nariznyi.webp",
+        "imageThumb": "/images/products/khlib/baton-chainyi-nariznyi-thumb.webp"
+      },
+      {
+        "id": "baton-z-kunzhutom",
+        "name": "Батон",
+        "subtitle": "з кунжутом",
+        "fullName": "Батон з кунжутом",
+        "weight": "400 г",
+        "xref": 337,
+        "sourcePage": 2,
+        "image": "/images/products/khlib/baton-z-kunzhutom.webp",
+        "imageThumb": "/images/products/khlib/baton-z-kunzhutom-thumb.webp"
+      },
+      {
+        "id": "baton-zernovyi-nariznyi",
+        "name": "Батон “Зерновий”",
+        "subtitle": "нарізний",
+        "fullName": "Батон “Зерновий” нарізний",
+        "weight": "430 г",
+        "xref": 873,
+        "sourcePage": 2,
+        "image": "/images/products/khlib/baton-zernovyi-nariznyi.webp",
+        "imageThumb": "/images/products/khlib/baton-zernovyi-nariznyi-thumb.webp"
+      },
+      {
+        "id": "baton-molochnyi",
+        "name": "Батон “Молочний”",
+        "subtitle": null,
+        "fullName": "Батон “Молочний”",
+        "weight": "330 г",
+        "xref": 355,
+        "sourcePage": 2,
+        "image": "/images/products/khlib/baton-molochnyi.webp",
+        "imageThumb": "/images/products/khlib/baton-molochnyi-thumb.webp"
+      },
+      {
+        "id": "bulka-miska",
+        "name": "Булка “Міська”",
+        "subtitle": null,
+        "fullName": "Булка “Міська”",
+        "weight": "300 г",
+        "xref": 339,
+        "sourcePage": 2,
+        "image": "/images/products/khlib/bulka-miska.webp",
+        "imageThumb": "/images/products/khlib/bulka-miska-thumb.webp"
+      },
+      {
+        "id": "baton-tsybulevyi",
+        "name": "Батон “Цибулевий”",
+        "subtitle": null,
+        "fullName": "Батон “Цибулевий”",
+        "weight": "350 г",
+        "xref": 352,
+        "sourcePage": 2,
+        "image": "/images/products/khlib/baton-tsybulevyi.webp",
+        "imageThumb": "/images/products/khlib/baton-tsybulevyi-thumb.webp"
+      }
+    ]
+  },
+  {
+    "name": "Хліб житній",
+    "slug": "khlib-zhytnii",
+    "items": [
+      {
+        "id": "palianytsia",
+        "name": "Паляниця",
+        "subtitle": null,
+        "fullName": "Паляниця",
+        "weight": "500 г",
+        "xref": 375,
+        "sourcePage": 3,
+        "image": "/images/products/khlib-zhytnii/palianytsia.webp",
+        "imageThumb": "/images/products/khlib-zhytnii/palianytsia-thumb.webp"
+      },
+      {
+        "id": "khlib-zhytnii",
+        "name": "Хліб житній",
+        "subtitle": null,
+        "fullName": "Хліб житній",
+        "weight": "350 г",
+        "xref": 374,
+        "sourcePage": 3,
+        "image": "/images/products/khlib-zhytnii/khlib-zhytnii.webp",
+        "imageThumb": "/images/products/khlib-zhytnii/khlib-zhytnii-thumb.webp"
+      },
+      {
+        "id": "khlib-zhytnii-nariznyi-z-pertsem",
+        "name": "Хліб житній",
+        "subtitle": "нарізний з перцем",
+        "fullName": "Хліб житній нарізний з перцем",
+        "weight": "380 г",
+        "xref": 939,
+        "sourcePage": 3,
+        "image": "/images/products/khlib-zhytnii/khlib-zhytnii-nariznyi-z-pertsem.webp",
+        "imageThumb": "/images/products/khlib-zhytnii/khlib-zhytnii-nariznyi-z-pertsem-thumb.webp"
+      },
+      {
+        "id": "khlib-zhytnii-2",
+        "name": "Хліб житній",
+        "subtitle": null,
+        "fullName": "Хліб житній",
+        "weight": "600 г",
+        "xref": 377,
+        "sourcePage": 3,
+        "image": "/images/products/khlib-zhytnii/khlib-zhytnii-2.webp",
+        "imageThumb": "/images/products/khlib-zhytnii/khlib-zhytnii-2-thumb.webp"
+      },
+      {
+        "id": "khlib-zhytnii-nariznyi",
+        "name": "Хліб житній",
+        "subtitle": "нарізний",
+        "fullName": "Хліб житній нарізний",
+        "weight": "600 г",
+        "xref": 383,
+        "sourcePage": 3,
+        "image": "/images/products/khlib-zhytnii/khlib-zhytnii-nariznyi.webp",
+        "imageThumb": "/images/products/khlib-zhytnii/khlib-zhytnii-nariznyi-thumb.webp"
+      },
+      {
+        "id": "khlib-rodzynka-nariznyi",
+        "name": "Хліб “Родзинка”",
+        "subtitle": "нарізний",
+        "fullName": "Хліб “Родзинка” нарізний",
+        "weight": "450 г",
+        "xref": 944,
+        "sourcePage": 3,
+        "image": "/images/products/khlib-zhytnii/khlib-rodzynka-nariznyi.webp",
+        "imageThumb": "/images/products/khlib-zhytnii/khlib-rodzynka-nariznyi-thumb.webp"
+      },
+      {
+        "id": "baton-zhytnii-nariznyi",
+        "name": "Батон Житній",
+        "subtitle": "нарізний",
+        "fullName": "Батон Житній нарізний",
+        "weight": "400 г",
+        "xref": 381,
+        "sourcePage": 3,
+        "image": "/images/products/khlib-zhytnii/baton-zhytnii-nariznyi.webp",
+        "imageThumb": "/images/products/khlib-zhytnii/baton-zhytnii-nariznyi-thumb.webp"
+      },
+      {
+        "id": "khlib-ukrainskyi",
+        "name": "Хліб “Український”",
+        "subtitle": null,
+        "fullName": "Хліб “Український”",
+        "weight": "600 г",
+        "xref": 378,
+        "sourcePage": 3,
+        "image": "/images/products/khlib-zhytnii/khlib-ukrainskyi.webp",
+        "imageThumb": "/images/products/khlib-zhytnii/khlib-ukrainskyi-thumb.webp"
+      },
+      {
+        "id": "khlib-tostovyi",
+        "name": "Хліб Тостовий",
+        "subtitle": null,
+        "fullName": "Хліб Тостовий",
+        "weight": "320 г",
+        "xref": 947,
+        "sourcePage": 3,
+        "image": "/images/products/khlib-zhytnii/khlib-tostovyi.webp",
+        "imageThumb": "/images/products/khlib-zhytnii/khlib-tostovyi-thumb.webp"
+      },
+      {
+        "id": "sukhari-paniruvalni",
+        "name": "Сухарі панірувальні",
+        "subtitle": null,
+        "fullName": "Сухарі панірувальні",
+        "weight": "200 г",
+        "xref": 382,
+        "sourcePage": 3,
+        "image": "/images/products/khlib-zhytnii/sukhari-paniruvalni.webp",
+        "imageThumb": "/images/products/khlib-zhytnii/sukhari-paniruvalni-thumb.webp"
+      },
+      {
+        "id": "bahet-khot-doh",
+        "name": "Багет “Хот-дог”",
+        "subtitle": null,
+        "fullName": "Багет “Хот-дог”",
+        "weight": "100 г",
+        "xref": 384,
+        "sourcePage": 3,
+        "image": "/images/products/khlib-zhytnii/bahet-khot-doh.webp",
+        "imageThumb": "/images/products/khlib-zhytnii/bahet-khot-doh-thumb.webp"
+      },
+      {
+        "id": "bulochka-dlia-panini",
+        "name": "Булочка для паніні",
+        "subtitle": null,
+        "fullName": "Булочка для паніні",
+        "weight": "120 г",
+        "xref": 385,
+        "sourcePage": 3,
+        "image": "/images/products/khlib-zhytnii/bulochka-dlia-panini.webp",
+        "imageThumb": "/images/products/khlib-zhytnii/bulochka-dlia-panini-thumb.webp"
+      }
+    ]
+  },
+  {
+    "name": "Здоба",
+    "slug": "zdoba",
+    "items": [
+      {
+        "id": "bulka-kosychka",
+        "name": "Булка “Косичка”",
+        "subtitle": null,
+        "fullName": "Булка “Косичка”",
+        "weight": "350 г",
+        "xref": 406,
+        "sourcePage": 4,
+        "image": "/images/products/zdoba/bulka-kosychka.webp",
+        "imageThumb": "/images/products/zdoba/bulka-kosychka-thumb.webp"
+      },
+      {
+        "id": "rohalyk-z-povydlom",
+        "name": "Рогалик з повидлом",
+        "subtitle": null,
+        "fullName": "Рогалик з повидлом",
+        "weight": "300 г",
+        "xref": 405,
+        "sourcePage": 4,
+        "image": "/images/products/zdoba/rohalyk-z-povydlom.webp",
+        "imageThumb": "/images/products/zdoba/rohalyk-z-povydlom-thumb.webp"
+      },
+      {
+        "id": "zavytok-z-syrom",
+        "name": "Завиток",
+        "subtitle": "з сиром",
+        "fullName": "Завиток з сиром",
+        "weight": "350 г",
+        "xref": 404,
+        "sourcePage": 4,
+        "image": "/images/products/zdoba/zavytok-z-syrom.webp",
+        "imageThumb": "/images/products/zdoba/zavytok-z-syrom-thumb.webp"
+      },
+      {
+        "id": "zavytok-z-makom",
+        "name": "Завиток",
+        "subtitle": "з маком",
+        "fullName": "Завиток з маком",
+        "weight": "350 г",
+        "xref": 409,
+        "sourcePage": 4,
+        "image": "/images/products/zdoba/zavytok-z-makom.webp",
+        "imageThumb": "/images/products/zdoba/zavytok-z-makom-thumb.webp"
+      },
+      {
+        "id": "zavytok-z-iablukom",
+        "name": "Завиток",
+        "subtitle": "з яблуком",
+        "fullName": "Завиток з яблуком",
+        "weight": "350 г",
+        "xref": 407,
+        "sourcePage": 4,
+        "image": "/images/products/zdoba/zavytok-z-iablukom.webp",
+        "imageThumb": "/images/products/zdoba/zavytok-z-iablukom-thumb.webp"
+      },
+      {
+        "id": "zavytok-z-polunytseiu",
+        "name": "Завиток",
+        "subtitle": "з полуницею",
+        "fullName": "Завиток з полуницею",
+        "weight": "350 г",
+        "xref": 408,
+        "sourcePage": 4,
+        "image": "/images/products/zdoba/zavytok-z-polunytseiu.webp",
+        "imageThumb": "/images/products/zdoba/zavytok-z-polunytseiu-thumb.webp"
+      },
+      {
+        "id": "rohalyk-pidkova-z-syrom-ta-dzhemom",
+        "name": "Рогалик “Підкова”",
+        "subtitle": "з сиром та джемом",
+        "fullName": "Рогалик “Підкова” з сиром та джемом",
+        "weight": "300 г",
+        "xref": 410,
+        "sourcePage": 4,
+        "image": "/images/products/zdoba/rohalyk-pidkova-z-syrom-ta-dzhemom.webp",
+        "imageThumb": "/images/products/zdoba/rohalyk-pidkova-z-syrom-ta-dzhemom-thumb.webp"
+      },
+      {
+        "id": "bulka-simeina-z-krykhtoiu",
+        "name": "Булка “Сімейна”",
+        "subtitle": "з крихтою",
+        "fullName": "Булка “Сімейна” з крихтою",
+        "weight": "300 г",
+        "xref": 415,
+        "sourcePage": 4,
+        "image": "/images/products/zdoba/bulka-simeina-z-krykhtoiu.webp",
+        "imageThumb": "/images/products/zdoba/bulka-simeina-z-krykhtoiu-thumb.webp"
+      },
+      {
+        "id": "bulka-simeina-z-korytseiu",
+        "name": "Булка “Сімейна”",
+        "subtitle": "з корицею",
+        "fullName": "Булка “Сімейна” з корицею",
+        "weight": "300 г",
+        "xref": 411,
+        "sourcePage": 4,
+        "image": "/images/products/zdoba/bulka-simeina-z-korytseiu.webp",
+        "imageThumb": "/images/products/zdoba/bulka-simeina-z-korytseiu-thumb.webp"
+      },
+      {
+        "id": "bulka-simeina-z-makom",
+        "name": "Булка “Сімейна”",
+        "subtitle": "з маком",
+        "fullName": "Булка “Сімейна” з маком",
+        "weight": "350 г",
+        "xref": 412,
+        "sourcePage": 4,
+        "image": "/images/products/zdoba/bulka-simeina-z-makom.webp",
+        "imageThumb": "/images/products/zdoba/bulka-simeina-z-makom-thumb.webp"
+      },
+      {
+        "id": "bulka-simeina-z-rodzynkamy",
+        "name": "Булка “Сімейна”",
+        "subtitle": "з родзинками",
+        "fullName": "Булка “Сімейна” з родзинками",
+        "weight": "350 г",
+        "xref": 413,
+        "sourcePage": 4,
+        "image": "/images/products/zdoba/bulka-simeina-z-rodzynkamy.webp",
+        "imageThumb": "/images/products/zdoba/bulka-simeina-z-rodzynkamy-thumb.webp"
+      },
+      {
+        "id": "bulka-simeina-z-rodzynkamy-ta-zavarnym-kremom",
+        "name": "Булка “Сімейна”",
+        "subtitle": "з родзинками та заварним кремом",
+        "fullName": "Булка “Сімейна” з родзинками та заварним кремом",
+        "weight": "400 г",
+        "xref": 414,
+        "sourcePage": 4,
+        "image": "/images/products/zdoba/bulka-simeina-z-rodzynkamy-ta-zavarnym-kremom.webp",
+        "imageThumb": "/images/products/zdoba/bulka-simeina-z-rodzynkamy-ta-zavarnym-kremom-thumb.webp"
+      }
+    ]
+  },
+  {
+    "name": "Штрудель та солодкі пироги",
+    "slug": "shtrudel-ta-solodki-pyrohy",
+    "items": [
+      {
+        "id": "pyrih-soniashnyk-z-syrom-ta-vyshneiu",
+        "name": "Пиріг “Соняшник”",
+        "subtitle": "з сиром та вишнею",
+        "fullName": "Пиріг “Соняшник” з сиром та вишнею",
+        "weight": "380 г",
+        "xref": 445,
+        "sourcePage": 5,
+        "image": "/images/products/shtrudel-ta-solodki-pyrohy/pyrih-soniashnyk-z-syrom-ta-vyshneiu.webp",
+        "imageThumb": "/images/products/shtrudel-ta-solodki-pyrohy/pyrih-soniashnyk-z-syrom-ta-vyshneiu-thumb.webp"
+      },
+      {
+        "id": "shtrudel-z-vyshneiu",
+        "name": "Штрудель",
+        "subtitle": "з вишнею",
+        "fullName": "Штрудель з вишнею",
+        "weight": "300 г",
+        "xref": 440,
+        "sourcePage": 5,
+        "image": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-vyshneiu.webp",
+        "imageThumb": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-vyshneiu-thumb.webp"
+      },
+      {
+        "id": "shtrudel-z-zhuravlynoiu",
+        "name": "Штрудель",
+        "subtitle": "з журавлиною",
+        "fullName": "Штрудель з журавлиною",
+        "weight": "300 г",
+        "xref": 441,
+        "sourcePage": 5,
+        "image": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-zhuravlynoiu.webp",
+        "imageThumb": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-zhuravlynoiu-thumb.webp"
+      },
+      {
+        "id": "shtrudel-z-makom",
+        "name": "Штрудель",
+        "subtitle": "з маком",
+        "fullName": "Штрудель з маком",
+        "weight": "300 г",
+        "xref": 435,
+        "sourcePage": 5,
+        "image": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-makom.webp",
+        "imageThumb": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-makom-thumb.webp"
+      },
+      {
+        "id": "shtrudel-z-iablukom",
+        "name": "Штрудель",
+        "subtitle": "з яблуком",
+        "fullName": "Штрудель з яблуком",
+        "weight": "280 г",
+        "xref": 439,
+        "sourcePage": 5,
+        "image": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-iablukom.webp",
+        "imageThumb": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-iablukom-thumb.webp"
+      },
+      {
+        "id": "shtrudel-z-makom-ta-iablukom",
+        "name": "Штрудель",
+        "subtitle": "з маком та яблуком",
+        "fullName": "Штрудель з маком та яблуком",
+        "weight": "300 г",
+        "xref": 434,
+        "sourcePage": 5,
+        "image": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-makom-ta-iablukom.webp",
+        "imageThumb": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-makom-ta-iablukom-thumb.webp"
+      },
+      {
+        "id": "shtrudel-z-syrom-ta-zelenniu",
+        "name": "Штрудель",
+        "subtitle": "з сиром та зеленню",
+        "fullName": "Штрудель з сиром та зеленню",
+        "weight": "250 г",
+        "xref": 442,
+        "sourcePage": 5,
+        "image": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-syrom-ta-zelenniu.webp",
+        "imageThumb": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-syrom-ta-zelenniu-thumb.webp"
+      },
+      {
+        "id": "shtrudel-z-malynoiu",
+        "name": "Штрудель",
+        "subtitle": "з малиною",
+        "fullName": "Штрудель з малиною",
+        "weight": "300 г",
+        "xref": 444,
+        "sourcePage": 5,
+        "image": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-malynoiu.webp",
+        "imageThumb": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-malynoiu-thumb.webp"
+      },
+      {
+        "id": "shtrudel-z-ananasom",
+        "name": "Штрудель",
+        "subtitle": "з ананасом",
+        "fullName": "Штрудель з ананасом",
+        "weight": "300 г",
+        "xref": 443,
+        "sourcePage": 5,
+        "image": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-ananasom.webp",
+        "imageThumb": "/images/products/shtrudel-ta-solodki-pyrohy/shtrudel-z-ananasom-thumb.webp"
+      },
+      {
+        "id": "bulochka-z-makom",
+        "name": "Булочка",
+        "subtitle": "з маком",
+        "fullName": "Булочка з маком",
+        "weight": "100 г",
+        "xref": 438,
+        "sourcePage": 5,
+        "image": "/images/products/shtrudel-ta-solodki-pyrohy/bulochka-z-makom.webp",
+        "imageThumb": "/images/products/shtrudel-ta-solodki-pyrohy/bulochka-z-makom-thumb.webp"
+      },
+      {
+        "id": "bulochka-fantaziia-z-zavarnym-kremom-ta-rodzynkamy",
+        "name": "Булочка “Фантазія”",
+        "subtitle": "з заварним кремом та родзинками",
+        "fullName": "Булочка “Фантазія” з заварним кремом та родзинками",
+        "weight": "120 г",
+        "xref": 436,
+        "sourcePage": 5,
+        "image": "/images/products/shtrudel-ta-solodki-pyrohy/bulochka-fantaziia-z-zavarnym-kremom-ta-rodzynkamy.webp",
+        "imageThumb": "/images/products/shtrudel-ta-solodki-pyrohy/bulochka-fantaziia-z-zavarnym-kremom-ta-rodzynkamy-thumb.webp"
+      },
+      {
+        "id": "bulochka-try-nachynky-mak-vyshnia-ta-zavarnyi-krem",
+        "name": "Булочка “Три начинки”",
+        "subtitle": "мак, вишня та заварний крем",
+        "fullName": "Булочка “Три начинки” мак, вишня та заварний крем",
+        "weight": "110 г",
+        "xref": 437,
+        "sourcePage": 5,
+        "image": "/images/products/shtrudel-ta-solodki-pyrohy/bulochka-try-nachynky-mak-vyshnia-ta-zavarnyi-krem.webp",
+        "imageThumb": "/images/products/shtrudel-ta-solodki-pyrohy/bulochka-try-nachynky-mak-vyshnia-ta-zavarnyi-krem-thumb.webp"
+      }
+    ]
+  },
+  {
+    "name": "Бріош та випічка",
+    "slug": "briosh-ta-vypichka",
+    "items": [
+      {
+        "id": "bulka-shokoladnytsia",
+        "name": "Булка “Шоколадниця”",
+        "subtitle": null,
+        "fullName": "Булка “Шоколадниця”",
+        "weight": "400 г",
+        "xref": 465,
+        "sourcePage": 6,
+        "image": "/images/products/briosh-ta-vypichka/bulka-shokoladnytsia.webp",
+        "imageThumb": "/images/products/briosh-ta-vypichka/bulka-shokoladnytsia-thumb.webp"
+      },
+      {
+        "id": "briosh-z-vyshneiu",
+        "name": "Бріош",
+        "subtitle": "з вишнею",
+        "fullName": "Бріош з вишнею",
+        "weight": "500 г",
+        "xref": 464,
+        "sourcePage": 6,
+        "image": "/images/products/briosh-ta-vypichka/briosh-z-vyshneiu.webp",
+        "imageThumb": "/images/products/briosh-ta-vypichka/briosh-z-vyshneiu-thumb.webp"
+      },
+      {
+        "id": "briosh-z-zavarnym-kremom",
+        "name": "Бріош",
+        "subtitle": "з заварним кремом",
+        "fullName": "Бріош з заварним кремом",
+        "weight": "500 г",
+        "xref": 466,
+        "sourcePage": 6,
+        "image": "/images/products/briosh-ta-vypichka/briosh-z-zavarnym-kremom.webp",
+        "imageThumb": "/images/products/briosh-ta-vypichka/briosh-z-zavarnym-kremom-thumb.webp"
+      },
+      {
+        "id": "briosh-z-polunytseiu",
+        "name": "Бріош",
+        "subtitle": "з полуницею",
+        "fullName": "Бріош з полуницею",
+        "weight": "500 г",
+        "xref": 472,
+        "sourcePage": 6,
+        "image": "/images/products/briosh-ta-vypichka/briosh-z-polunytseiu.webp",
+        "imageThumb": "/images/products/briosh-ta-vypichka/briosh-z-polunytseiu-thumb.webp"
+      },
+      {
+        "id": "briosh-z-syrom",
+        "name": "Бріош",
+        "subtitle": "з сиром",
+        "fullName": "Бріош з сиром",
+        "weight": "500 г",
+        "xref": 473,
+        "sourcePage": 6,
+        "image": "/images/products/briosh-ta-vypichka/briosh-z-syrom.webp",
+        "imageThumb": "/images/products/briosh-ta-vypichka/briosh-z-syrom-thumb.webp"
+      },
+      {
+        "id": "briosh-z-makom",
+        "name": "Бріош",
+        "subtitle": "з маком",
+        "fullName": "Бріош з маком",
+        "weight": "500 г",
+        "xref": 471,
+        "sourcePage": 6,
+        "image": "/images/products/briosh-ta-vypichka/briosh-z-makom.webp",
+        "imageThumb": "/images/products/briosh-ta-vypichka/briosh-z-makom-thumb.webp"
+      },
+      {
+        "id": "briosh-z-iablukom",
+        "name": "Бріош",
+        "subtitle": "з яблуком",
+        "fullName": "Бріош з яблуком",
+        "weight": "500 г",
+        "xref": 474,
+        "sourcePage": 6,
+        "image": "/images/products/briosh-ta-vypichka/briosh-z-iablukom.webp",
+        "imageThumb": "/images/products/briosh-ta-vypichka/briosh-z-iablukom-thumb.webp"
+      },
+      {
+        "id": "vatrushka",
+        "name": "Ватрушка",
+        "subtitle": null,
+        "fullName": "Ватрушка",
+        "weight": "120 г",
+        "xref": 475,
+        "sourcePage": 6,
+        "image": "/images/products/briosh-ta-vypichka/vatrushka.webp",
+        "imageThumb": "/images/products/briosh-ta-vypichka/vatrushka-thumb.webp"
+      },
+      {
+        "id": "sosyska-v-tisti",
+        "name": "Сосиска в тісті",
+        "subtitle": null,
+        "fullName": "Сосиска в тісті",
+        "weight": "150 г",
+        "xref": 467,
+        "sourcePage": 6,
+        "image": "/images/products/briosh-ta-vypichka/sosyska-v-tisti.webp",
+        "imageThumb": "/images/products/briosh-ta-vypichka/sosyska-v-tisti-thumb.webp"
+      },
+      {
+        "id": "shtrudel-z-sosyskoiu",
+        "name": "Штрудель",
+        "subtitle": "з сосискою",
+        "fullName": "Штрудель з сосискою",
+        "weight": "170 г",
+        "xref": 469,
+        "sourcePage": 6,
+        "image": "/images/products/briosh-ta-vypichka/shtrudel-z-sosyskoiu.webp",
+        "imageThumb": "/images/products/briosh-ta-vypichka/shtrudel-z-sosyskoiu-thumb.webp"
+      },
+      {
+        "id": "brusketa-z-kopchenoiu-kovbaskoiu-ta-syrom",
+        "name": "Брускета",
+        "subtitle": "з копченою ковбаскою та сиром",
+        "fullName": "Брускета з копченою ковбаскою та сиром",
+        "weight": "130 г",
+        "xref": 468,
+        "sourcePage": 6,
+        "image": "/images/products/briosh-ta-vypichka/brusketa-z-kopchenoiu-kovbaskoiu-ta-syrom.webp",
+        "imageThumb": "/images/products/briosh-ta-vypichka/brusketa-z-kopchenoiu-kovbaskoiu-ta-syrom-thumb.webp"
+      },
+      {
+        "id": "kruasan-z-shynkoiu-ta-syrom",
+        "name": "Круасан",
+        "subtitle": "з шинкою та сиром",
+        "fullName": "Круасан з шинкою та сиром",
+        "weight": "75 г",
+        "xref": 470,
+        "sourcePage": 6,
+        "image": "/images/products/briosh-ta-vypichka/kruasan-z-shynkoiu-ta-syrom.webp",
+        "imageThumb": "/images/products/briosh-ta-vypichka/kruasan-z-shynkoiu-ta-syrom-thumb.webp"
+      }
+    ]
+  },
+  {
+    "name": "Піца, Сіннабон та пироги",
+    "slug": "pitsa-sinnabon-ta-pyrohy",
+    "items": [
+      {
+        "id": "pitsa",
+        "name": "Піца",
+        "subtitle": null,
+        "fullName": "Піца",
+        "weight": "150 г",
+        "xref": 494,
+        "sourcePage": 7,
+        "image": "/images/products/pitsa-sinnabon-ta-pyrohy/pitsa.webp",
+        "imageThumb": "/images/products/pitsa-sinnabon-ta-pyrohy/pitsa-thumb.webp"
+      },
+      {
+        "id": "zahotovka-dlia-pitsy",
+        "name": "Заготовка",
+        "subtitle": "для піци",
+        "fullName": "Заготовка для піци",
+        "weight": "180 г",
+        "xref": 495,
+        "sourcePage": 7,
+        "image": "/images/products/pitsa-sinnabon-ta-pyrohy/zahotovka-dlia-pitsy.webp",
+        "imageThumb": "/images/products/pitsa-sinnabon-ta-pyrohy/zahotovka-dlia-pitsy-thumb.webp"
+      },
+      {
+        "id": "snek-pitsa",
+        "name": "Снек-піца",
+        "subtitle": null,
+        "fullName": "Снек-піца",
+        "weight": "130 г",
+        "xref": 497,
+        "sourcePage": 7,
+        "image": "/images/products/pitsa-sinnabon-ta-pyrohy/snek-pitsa.webp",
+        "imageThumb": "/images/products/pitsa-sinnabon-ta-pyrohy/snek-pitsa-thumb.webp"
+      },
+      {
+        "id": "sinnabon-krem-vyshnia",
+        "name": "Сіннабон",
+        "subtitle": "крем-вишня",
+        "fullName": "Сіннабон крем-вишня",
+        "weight": "200 г",
+        "xref": 498,
+        "sourcePage": 7,
+        "image": "/images/products/pitsa-sinnabon-ta-pyrohy/sinnabon-krem-vyshnia.webp",
+        "imageThumb": "/images/products/pitsa-sinnabon-ta-pyrohy/sinnabon-krem-vyshnia-thumb.webp"
+      },
+      {
+        "id": "sinnabon-krem-malyna",
+        "name": "Сіннабон",
+        "subtitle": "крем-малина",
+        "fullName": "Сіннабон крем-малина",
+        "weight": "200 г",
+        "xref": 500,
+        "sourcePage": 7,
+        "image": "/images/products/pitsa-sinnabon-ta-pyrohy/sinnabon-krem-malyna.webp",
+        "imageThumb": "/images/products/pitsa-sinnabon-ta-pyrohy/sinnabon-krem-malyna-thumb.webp"
+      },
+      {
+        "id": "sinnabon-krem-shokolad",
+        "name": "Сіннабон",
+        "subtitle": "крем-шоколад",
+        "fullName": "Сіннабон крем-шоколад",
+        "weight": "200 г",
+        "xref": 499,
+        "sourcePage": 7,
+        "image": "/images/products/pitsa-sinnabon-ta-pyrohy/sinnabon-krem-shokolad.webp",
+        "imageThumb": "/images/products/pitsa-sinnabon-ta-pyrohy/sinnabon-krem-shokolad-thumb.webp"
+      },
+      {
+        "id": "pyrih-trubochka-rys-z-iaitsem",
+        "name": "Пиріг “Трубочка”",
+        "subtitle": "рис з яйцем",
+        "fullName": "Пиріг “Трубочка” рис з яйцем",
+        "weight": "100 г",
+        "xref": 496,
+        "sourcePage": 7,
+        "image": "/images/products/pitsa-sinnabon-ta-pyrohy/pyrih-trubochka-rys-z-iaitsem.webp",
+        "imageThumb": "/images/products/pitsa-sinnabon-ta-pyrohy/pyrih-trubochka-rys-z-iaitsem-thumb.webp"
+      },
+      {
+        "id": "pyrih-z-kapustoiu",
+        "name": "Пиріг",
+        "subtitle": "з капустою",
+        "fullName": "Пиріг з капустою",
+        "weight": "80 г",
+        "xref": 504,
+        "sourcePage": 7,
+        "image": "/images/products/pitsa-sinnabon-ta-pyrohy/pyrih-z-kapustoiu.webp",
+        "imageThumb": "/images/products/pitsa-sinnabon-ta-pyrohy/pyrih-z-kapustoiu-thumb.webp"
+      },
+      {
+        "id": "pyrih-z-kartopleiu",
+        "name": "Пиріг",
+        "subtitle": "з картоплею",
+        "fullName": "Пиріг з картоплею",
+        "weight": "80 г",
+        "xref": 501,
+        "sourcePage": 7,
+        "image": "/images/products/pitsa-sinnabon-ta-pyrohy/pyrih-z-kartopleiu.webp",
+        "imageThumb": "/images/products/pitsa-sinnabon-ta-pyrohy/pyrih-z-kartopleiu-thumb.webp"
+      },
+      {
+        "id": "pyrih-z-miasom",
+        "name": "Пиріг",
+        "subtitle": "з мʼясом",
+        "fullName": "Пиріг з мʼясом",
+        "weight": "80 г",
+        "xref": 502,
+        "sourcePage": 7,
+        "image": "/images/products/pitsa-sinnabon-ta-pyrohy/pyrih-z-miasom.webp",
+        "imageThumb": "/images/products/pitsa-sinnabon-ta-pyrohy/pyrih-z-miasom-thumb.webp"
+      },
+      {
+        "id": "pyrih-z-vyshneiu-ta-iablukom",
+        "name": "Пиріг",
+        "subtitle": "з вишнею та яблуком",
+        "fullName": "Пиріг з вишнею та яблуком",
+        "weight": "80 г",
+        "xref": 503,
+        "sourcePage": 7,
+        "image": "/images/products/pitsa-sinnabon-ta-pyrohy/pyrih-z-vyshneiu-ta-iablukom.webp",
+        "imageThumb": "/images/products/pitsa-sinnabon-ta-pyrohy/pyrih-z-vyshneiu-ta-iablukom-thumb.webp"
+      },
+      {
+        "id": "pyrih-z-makom",
+        "name": "Пиріг",
+        "subtitle": "з маком",
+        "fullName": "Пиріг з маком",
+        "weight": "80 г",
+        "xref": 505,
+        "sourcePage": 7,
+        "image": "/images/products/pitsa-sinnabon-ta-pyrohy/pyrih-z-makom.webp",
+        "imageThumb": "/images/products/pitsa-sinnabon-ta-pyrohy/pyrih-z-makom-thumb.webp"
+      }
+    ]
+  },
+  {
+    "name": "Пироги смажені",
+    "slug": "pyrohy-smazheni",
+    "items": [
+      {
+        "id": "pyrih-z-rysom-ta-iaitsem",
+        "name": "Пиріг",
+        "subtitle": "з рисом та яйцем",
+        "fullName": "Пиріг з рисом та яйцем",
+        "weight": "80 г",
+        "xref": 520,
+        "sourcePage": 8,
+        "image": "/images/products/pyrohy-smazheni/pyrih-z-rysom-ta-iaitsem.webp",
+        "imageThumb": "/images/products/pyrohy-smazheni/pyrih-z-rysom-ta-iaitsem-thumb.webp"
+      },
+      {
+        "id": "pyrih-z-iablukom",
+        "name": "Пиріг",
+        "subtitle": "з яблуком",
+        "fullName": "Пиріг з яблуком",
+        "weight": "80 г",
+        "xref": 521,
+        "sourcePage": 8,
+        "image": "/images/products/pyrohy-smazheni/pyrih-z-iablukom.webp",
+        "imageThumb": "/images/products/pyrohy-smazheni/pyrih-z-iablukom-thumb.webp"
+      },
+      {
+        "id": "pyrih-zi-slyvoiu",
+        "name": "Пиріг",
+        "subtitle": "зі сливою",
+        "fullName": "Пиріг зі сливою",
+        "weight": "80 г",
+        "xref": 522,
+        "sourcePage": 8,
+        "image": "/images/products/pyrohy-smazheni/pyrih-zi-slyvoiu.webp",
+        "imageThumb": "/images/products/pyrohy-smazheni/pyrih-zi-slyvoiu-thumb.webp"
+      },
+      {
+        "id": "pyrih-zi-smorodynoiu",
+        "name": "Пиріг",
+        "subtitle": "зі смородиною",
+        "fullName": "Пиріг зі смородиною",
+        "weight": "80 г",
+        "xref": 524,
+        "sourcePage": 8,
+        "image": "/images/products/pyrohy-smazheni/pyrih-zi-smorodynoiu.webp",
+        "imageThumb": "/images/products/pyrohy-smazheni/pyrih-zi-smorodynoiu-thumb.webp"
+      },
+      {
+        "id": "pyrih-z-syrom",
+        "name": "Пиріг",
+        "subtitle": "з сиром",
+        "fullName": "Пиріг з сиром",
+        "weight": "80 г",
+        "xref": 526,
+        "sourcePage": 8,
+        "image": "/images/products/pyrohy-smazheni/pyrih-z-syrom.webp",
+        "imageThumb": "/images/products/pyrohy-smazheni/pyrih-z-syrom-thumb.webp"
+      },
+      {
+        "id": "pyrih-z-polunytseiu",
+        "name": "Пиріг",
+        "subtitle": "з полуницею",
+        "fullName": "Пиріг з полуницею",
+        "weight": "80 г",
+        "xref": 523,
+        "sourcePage": 8,
+        "image": "/images/products/pyrohy-smazheni/pyrih-z-polunytseiu.webp",
+        "imageThumb": "/images/products/pyrohy-smazheni/pyrih-z-polunytseiu-thumb.webp"
+      },
+      {
+        "id": "pyrih-z-malynoiu",
+        "name": "Пиріг",
+        "subtitle": "з малиною",
+        "fullName": "Пиріг з малиною",
+        "weight": "80 г",
+        "xref": 527,
+        "sourcePage": 8,
+        "image": "/images/products/pyrohy-smazheni/pyrih-z-malynoiu.webp",
+        "imageThumb": "/images/products/pyrohy-smazheni/pyrih-z-malynoiu-thumb.webp"
+      },
+      {
+        "id": "pyrih-z-abrykosamy",
+        "name": "Пиріг",
+        "subtitle": "з абрикосами",
+        "fullName": "Пиріг з абрикосами",
+        "weight": "80 г",
+        "xref": 525,
+        "sourcePage": 8,
+        "image": "/images/products/pyrohy-smazheni/pyrih-z-abrykosamy.webp",
+        "imageThumb": "/images/products/pyrohy-smazheni/pyrih-z-abrykosamy-thumb.webp"
+      }
+    ]
+  },
+  {
+    "name": "Заварні тістечка та кекси",
+    "slug": "zavarni-tistechka-ta-keksy",
+    "items": [
+      {
+        "id": "zavarne-tistechko-baunti",
+        "name": "Заварне тістечко",
+        "subtitle": "“Баунті”",
+        "fullName": "Заварне тістечко “Баунті”",
+        "weight": null,
+        "xref": 534,
+        "sourcePage": 9,
+        "image": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-baunti.webp",
+        "imageThumb": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-baunti-thumb.webp"
+      },
+      {
+        "id": "zavarne-tistechko-saturn-z-vershkamy",
+        "name": "Заварне тістечко",
+        "subtitle": "“Сатурн” з вершками",
+        "fullName": "Заварне тістечко “Сатурн” з вершками",
+        "weight": null,
+        "xref": 535,
+        "sourcePage": 9,
+        "image": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-saturn-z-vershkamy.webp",
+        "imageThumb": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-saturn-z-vershkamy-thumb.webp"
+      },
+      {
+        "id": "zavarne-tistechko-profitroli-z-zavarnym-kremom",
+        "name": "Заварне тістечко",
+        "subtitle": "“Профітролі” з заварним кремом",
+        "fullName": "Заварне тістечко “Профітролі” з заварним кремом",
+        "weight": null,
+        "xref": 536,
+        "sourcePage": 9,
+        "image": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-profitroli-z-zavarnym-kremom.webp",
+        "imageThumb": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-profitroli-z-zavarnym-kremom-thumb.webp"
+      },
+      {
+        "id": "zavarne-tistechko-eklery-z-vershkamy",
+        "name": "Заварне тістечко",
+        "subtitle": "Еклери з вершками",
+        "fullName": "Заварне тістечко Еклери з вершками",
+        "weight": null,
+        "xref": 537,
+        "sourcePage": 9,
+        "image": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-eklery-z-vershkamy.webp",
+        "imageThumb": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-eklery-z-vershkamy-thumb.webp"
+      },
+      {
+        "id": "zavarne-tistechko-maliuky-zi-zhushchenym-molokom",
+        "name": "Заварне тістечко",
+        "subtitle": "“Малюки” зі згущеним молоком",
+        "fullName": "Заварне тістечко “Малюки” зі згущеним молоком",
+        "weight": null,
+        "xref": 538,
+        "sourcePage": 9,
+        "image": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-maliuky-zi-zhushchenym-molokom.webp",
+        "imageThumb": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-maliuky-zi-zhushchenym-molokom-thumb.webp"
+      },
+      {
+        "id": "zavarne-tistechko-spychka-z-syrom",
+        "name": "Заварне тістечко",
+        "subtitle": "“Спичка” з сиром",
+        "fullName": "Заварне тістечко “Спичка” з сиром",
+        "weight": null,
+        "xref": 539,
+        "sourcePage": 9,
+        "image": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-spychka-z-syrom.webp",
+        "imageThumb": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-spychka-z-syrom-thumb.webp"
+      },
+      {
+        "id": "zavarne-tistechko-z-vershkovym-kremom",
+        "name": "Заварне тістечко",
+        "subtitle": "з вершковим кремом",
+        "fullName": "Заварне тістечко з вершковим кремом",
+        "weight": null,
+        "xref": 540,
+        "sourcePage": 9,
+        "image": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-z-vershkovym-kremom.webp",
+        "imageThumb": "/images/products/zavarni-tistechka-ta-keksy/zavarne-tistechko-z-vershkovym-kremom-thumb.webp"
+      },
+      {
+        "id": "shokoladne-polentse-z-zhuravlynoiu",
+        "name": "“Шоколадне поленце”",
+        "subtitle": "з журавлиною",
+        "fullName": "“Шоколадне поленце” з журавлиною",
+        "weight": null,
+        "xref": 541,
+        "sourcePage": 9,
+        "image": "/images/products/zavarni-tistechka-ta-keksy/shokoladne-polentse-z-zhuravlynoiu.webp",
+        "imageThumb": "/images/products/zavarni-tistechka-ta-keksy/shokoladne-polentse-z-zhuravlynoiu-thumb.webp"
+      },
+      {
+        "id": "koshyk-pisochnyi-z-vyshneiu",
+        "name": "Кошик пісочний",
+        "subtitle": "з вишнею",
+        "fullName": "Кошик пісочний з вишнею",
+        "weight": null,
+        "xref": 542,
+        "sourcePage": 9,
+        "image": "/images/products/zavarni-tistechka-ta-keksy/koshyk-pisochnyi-z-vyshneiu.webp",
+        "imageThumb": "/images/products/zavarni-tistechka-ta-keksy/koshyk-pisochnyi-z-vyshneiu-thumb.webp"
+      },
+      {
+        "id": "keks-z-rodzynkamy",
+        "name": "Кекс",
+        "subtitle": "з родзинками",
+        "fullName": "Кекс з родзинками",
+        "weight": null,
+        "xref": 543,
+        "sourcePage": 9,
+        "image": "/images/products/zavarni-tistechka-ta-keksy/keks-z-rodzynkamy.webp",
+        "imageThumb": "/images/products/zavarni-tistechka-ta-keksy/keks-z-rodzynkamy-thumb.webp"
+      },
+      {
+        "id": "keks-shokoladnyi-z-vyshneiu",
+        "name": "Кекс",
+        "subtitle": "шоколадний з вишнею",
+        "fullName": "Кекс шоколадний з вишнею",
+        "weight": null,
+        "xref": 544,
+        "sourcePage": 9,
+        "image": "/images/products/zavarni-tistechka-ta-keksy/keks-shokoladnyi-z-vyshneiu.webp",
+        "imageThumb": "/images/products/zavarni-tistechka-ta-keksy/keks-shokoladnyi-z-vyshneiu-thumb.webp"
+      },
+      {
+        "id": "keks-zi-zhushchenym-molokom-ta-horikhom",
+        "name": "Кекс",
+        "subtitle": "зі згущеним молоком та горіхом",
+        "fullName": "Кекс зі згущеним молоком та горіхом",
+        "weight": null,
+        "xref": 545,
+        "sourcePage": 9,
+        "image": "/images/products/zavarni-tistechka-ta-keksy/keks-zi-zhushchenym-molokom-ta-horikhom.webp",
+        "imageThumb": "/images/products/zavarni-tistechka-ta-keksy/keks-zi-zhushchenym-molokom-ta-horikhom-thumb.webp"
+      }
+    ]
+  },
+  {
+    "name": "Рулети, слойки та круасани",
+    "slug": "rulety-sloiky-ta-kruasany",
+    "items": [
+      {
+        "id": "kiltse-pisochne-z-horikhom",
+        "name": "Кільце пісочне",
+        "subtitle": "з горіхом",
+        "fullName": "Кільце пісочне з горіхом",
+        "weight": null,
+        "xref": 552,
+        "sourcePage": 10,
+        "image": "/images/products/rulety-sloiky-ta-kruasany/kiltse-pisochne-z-horikhom.webp",
+        "imageThumb": "/images/products/rulety-sloiky-ta-kruasany/kiltse-pisochne-z-horikhom-thumb.webp"
+      },
+      {
+        "id": "kruasan-abrykos-apelsyn-vyshnia-malyna-shokolad-zavarnyi-krem-polunytsia-zhushchene-moloko",
+        "name": "Круасан",
+        "subtitle": "абрикос, апельсин, вишня, малина, шоколад, заварний крем, полуниця, згущене молоко",
+        "fullName": "Круасан абрикос, апельсин, вишня, малина, шоколад, заварний крем, полуниця, згущене молоко",
+        "weight": null,
+        "xref": 553,
+        "sourcePage": 10,
+        "image": "/images/products/rulety-sloiky-ta-kruasany/kruasan-abrykos-apelsyn-vyshnia-malyna-shokolad-zavarnyi-krem-polunytsia-zhushchene-moloko.webp",
+        "imageThumb": "/images/products/rulety-sloiky-ta-kruasany/kruasan-abrykos-apelsyn-vyshnia-malyna-shokolad-zavarnyi-krem-polunytsia-zhushchene-moloko-thumb.webp"
+      },
+      {
+        "id": "mafin-vedmedyk-barbi",
+        "name": "Мафін “Ведмедик Барбі”",
+        "subtitle": null,
+        "fullName": "Мафін “Ведмедик Барбі”",
+        "weight": null,
+        "xref": 556,
+        "sourcePage": 10,
+        "image": "/images/products/rulety-sloiky-ta-kruasany/mafin-vedmedyk-barbi.webp",
+        "imageThumb": "/images/products/rulety-sloiky-ta-kruasany/mafin-vedmedyk-barbi-thumb.webp"
+      },
+      {
+        "id": "rulet-medovyi-z-bananom",
+        "name": "Рулет “Медовий”",
+        "subtitle": "з бананом",
+        "fullName": "Рулет “Медовий” з бананом",
+        "weight": null,
+        "xref": 554,
+        "sourcePage": 10,
+        "image": "/images/products/rulety-sloiky-ta-kruasany/rulet-medovyi-z-bananom.webp",
+        "imageThumb": "/images/products/rulety-sloiky-ta-kruasany/rulet-medovyi-z-bananom-thumb.webp"
+      },
+      {
+        "id": "rulet-medovyi-z-plombirom",
+        "name": "Рулет “Медовий”",
+        "subtitle": "з пломбіром",
+        "fullName": "Рулет “Медовий” з пломбіром",
+        "weight": null,
+        "xref": 555,
+        "sourcePage": 10,
+        "image": "/images/products/rulety-sloiky-ta-kruasany/rulet-medovyi-z-plombirom.webp",
+        "imageThumb": "/images/products/rulety-sloiky-ta-kruasany/rulet-medovyi-z-plombirom-thumb.webp"
+      },
+      {
+        "id": "rulet-vishenka-spychka-z-syrom",
+        "name": "Рулет “Вішенка”",
+        "subtitle": "“Спичка” з сиром",
+        "fullName": "Рулет “Вішенка” “Спичка” з сиром",
+        "weight": null,
+        "xref": 557,
+        "sourcePage": 10,
+        "image": "/images/products/rulety-sloiky-ta-kruasany/rulet-vishenka-spychka-z-syrom.webp",
+        "imageThumb": "/images/products/rulety-sloiky-ta-kruasany/rulet-vishenka-spychka-z-syrom-thumb.webp"
+      },
+      {
+        "id": "sloika-slastena-z-vershkovym-kremom",
+        "name": "Слойка “Сластена”",
+        "subtitle": "з вершковим кремом",
+        "fullName": "Слойка “Сластена” з вершковим кремом",
+        "weight": null,
+        "xref": 558,
+        "sourcePage": 10,
+        "image": "/images/products/rulety-sloiky-ta-kruasany/sloika-slastena-z-vershkovym-kremom.webp",
+        "imageThumb": "/images/products/rulety-sloiky-ta-kruasany/sloika-slastena-z-vershkovym-kremom-thumb.webp"
+      },
+      {
+        "id": "sloika-z-abrykosovym-dzhemom",
+        "name": "Слойка",
+        "subtitle": "з абрикосовим джемом",
+        "fullName": "Слойка з абрикосовим джемом",
+        "weight": null,
+        "xref": 559,
+        "sourcePage": 10,
+        "image": "/images/products/rulety-sloiky-ta-kruasany/sloika-z-abrykosovym-dzhemom.webp",
+        "imageThumb": "/images/products/rulety-sloiky-ta-kruasany/sloika-z-abrykosovym-dzhemom-thumb.webp"
+      },
+      {
+        "id": "sloika-z-vyshchnevym-dzhemom",
+        "name": "Слойка",
+        "subtitle": "з вищневим джемом",
+        "fullName": "Слойка з вищневим джемом",
+        "weight": null,
+        "xref": 560,
+        "sourcePage": 10,
+        "image": "/images/products/rulety-sloiky-ta-kruasany/sloika-z-vyshchnevym-dzhemom.webp",
+        "imageThumb": "/images/products/rulety-sloiky-ta-kruasany/sloika-z-vyshchnevym-dzhemom-thumb.webp"
+      },
+      {
+        "id": "sloika-shtrudel-malyna-z-tvorohom",
+        "name": "Слойка “Штрудель”",
+        "subtitle": "малина з творогом",
+        "fullName": "Слойка “Штрудель” малина з творогом",
+        "weight": null,
+        "xref": 561,
+        "sourcePage": 10,
+        "image": "/images/products/rulety-sloiky-ta-kruasany/sloika-shtrudel-malyna-z-tvorohom.webp",
+        "imageThumb": "/images/products/rulety-sloiky-ta-kruasany/sloika-shtrudel-malyna-z-tvorohom-thumb.webp"
+      },
+      {
+        "id": "trubochka-z-vershkamy",
+        "name": "Трубочка",
+        "subtitle": "з вершками",
+        "fullName": "Трубочка з вершками",
+        "weight": null,
+        "xref": 563,
+        "sourcePage": 10,
+        "image": "/images/products/rulety-sloiky-ta-kruasany/trubochka-z-vershkamy.webp",
+        "imageThumb": "/images/products/rulety-sloiky-ta-kruasany/trubochka-z-vershkamy-thumb.webp"
+      },
+      {
+        "id": "sochnyk-z-syrom",
+        "name": "Сочник",
+        "subtitle": "з сиром",
+        "fullName": "Сочник з сиром",
+        "weight": null,
+        "xref": 562,
+        "sourcePage": 10,
+        "image": "/images/products/rulety-sloiky-ta-kruasany/sochnyk-z-syrom.webp",
+        "imageThumb": "/images/products/rulety-sloiky-ta-kruasany/sochnyk-z-syrom-thumb.webp"
+      }
+    ]
+  },
+  {
+    "name": "Торти",
+    "slug": "torty",
+    "items": [
+      {
+        "id": "tistechko-kartoplia",
+        "name": "Тістечко “Картопля”",
+        "subtitle": null,
+        "fullName": "Тістечко “Картопля”",
+        "weight": null,
+        "xref": 581,
+        "sourcePage": 11,
+        "image": "/images/products/torty/tistechko-kartoplia.webp",
+        "imageThumb": "/images/products/torty/tistechko-kartoplia-thumb.webp"
+      },
+      {
+        "id": "tort-kazka",
+        "name": "Торт “Казка”",
+        "subtitle": null,
+        "fullName": "Торт “Казка”",
+        "weight": null,
+        "xref": 580,
+        "sourcePage": 11,
+        "image": "/images/products/torty/tort-kazka.webp",
+        "imageThumb": "/images/products/torty/tort-kazka-thumb.webp"
+      },
+      {
+        "id": "tort-kosmos",
+        "name": "Торт “Космос”",
+        "subtitle": null,
+        "fullName": "Торт “Космос”",
+        "weight": null,
+        "xref": 574,
+        "sourcePage": 11,
+        "image": "/images/products/torty/tort-kosmos.webp",
+        "imageThumb": "/images/products/torty/tort-kosmos-thumb.webp"
+      },
+      {
+        "id": "tort-lysenia",
+        "name": "Торт “Лисеня”",
+        "subtitle": null,
+        "fullName": "Торт “Лисеня”",
+        "weight": null,
+        "xref": 575,
+        "sourcePage": 11,
+        "image": "/images/products/torty/tort-lysenia.webp",
+        "imageThumb": "/images/products/torty/tort-lysenia-thumb.webp"
+      },
+      {
+        "id": "tort-nizhnist",
+        "name": "Торт “Ніжність”",
+        "subtitle": null,
+        "fullName": "Торт “Ніжність”",
+        "weight": null,
+        "xref": 570,
+        "sourcePage": 11,
+        "image": "/images/products/torty/tort-nizhnist.webp",
+        "imageThumb": "/images/products/torty/tort-nizhnist-thumb.webp"
+      },
+      {
+        "id": "tort-medovyk",
+        "name": "Торт “Медовик“",
+        "subtitle": null,
+        "fullName": "Торт “Медовик“",
+        "weight": null,
+        "xref": 571,
+        "sourcePage": 11,
+        "image": "/images/products/torty/tort-medovyk.webp",
+        "imageThumb": "/images/products/torty/tort-medovyk-thumb.webp"
+      },
+      {
+        "id": "tort-napoleon",
+        "name": "Торт “Наполеон”",
+        "subtitle": null,
+        "fullName": "Торт “Наполеон”",
+        "weight": null,
+        "xref": 572,
+        "sourcePage": 11,
+        "image": "/images/products/torty/tort-napoleon.webp",
+        "imageThumb": "/images/products/torty/tort-napoleon-thumb.webp"
+      },
+      {
+        "id": "tort-prazkyi",
+        "name": "Торт “Празький”",
+        "subtitle": null,
+        "fullName": "Торт “Празький”",
+        "weight": null,
+        "xref": 576,
+        "sourcePage": 11,
+        "image": "/images/products/torty/tort-prazkyi.webp",
+        "imageThumb": "/images/products/torty/tort-prazkyi-thumb.webp"
+      },
+      {
+        "id": "tort-prazkyi-z-vyshneiu",
+        "name": "Торт “Празький з вишнею”",
+        "subtitle": null,
+        "fullName": "Торт “Празький з вишнею”",
+        "weight": null,
+        "xref": 577,
+        "sourcePage": 11,
+        "image": "/images/products/torty/tort-prazkyi-z-vyshneiu.webp",
+        "imageThumb": "/images/products/torty/tort-prazkyi-z-vyshneiu-thumb.webp"
+      },
+      {
+        "id": "tort-smetannyk",
+        "name": "Торт “Сметанник”",
+        "subtitle": null,
+        "fullName": "Торт “Сметанник”",
+        "weight": null,
+        "xref": 573,
+        "sourcePage": 11,
+        "image": "/images/products/torty/tort-smetannyk.webp",
+        "imageThumb": "/images/products/torty/tort-smetannyk-thumb.webp"
+      },
+      {
+        "id": "tort-chornychnyi-lis",
+        "name": "Торт “Чорничний ліс”",
+        "subtitle": null,
+        "fullName": "Торт “Чорничний ліс”",
+        "weight": null,
+        "xref": 578,
+        "sourcePage": 11,
+        "image": "/images/products/torty/tort-chornychnyi-lis.webp",
+        "imageThumb": "/images/products/torty/tort-chornychnyi-lis-thumb.webp"
+      },
+      {
+        "id": "tort-sher-ami",
+        "name": "Торт “Шер-Амі”",
+        "subtitle": null,
+        "fullName": "Торт “Шер-Амі”",
+        "weight": null,
+        "xref": 579,
+        "sourcePage": 11,
+        "image": "/images/products/torty/tort-sher-ami.webp",
+        "imageThumb": "/images/products/torty/tort-sher-ami-thumb.webp"
+      },
+      {
+        "id": "tort-tropik",
+        "name": "Торт “Тропік”",
+        "subtitle": null,
+        "fullName": "Торт “Тропік”",
+        "weight": null,
+        "xref": 588,
+        "sourcePage": 12,
+        "image": "/images/products/torty/tort-tropik.webp",
+        "imageThumb": "/images/products/torty/tort-tropik-thumb.webp"
+      },
+      {
+        "id": "tort-kardynal",
+        "name": "Торт “Кардинал”",
+        "subtitle": null,
+        "fullName": "Торт “Кардинал”",
+        "weight": null,
+        "xref": 589,
+        "sourcePage": 12,
+        "image": "/images/products/torty/tort-kardynal.webp",
+        "imageThumb": "/images/products/torty/tort-kardynal-thumb.webp"
+      },
+      {
+        "id": "tort-pincher",
+        "name": "Торт “Пінчер”",
+        "subtitle": null,
+        "fullName": "Торт “Пінчер”",
+        "weight": null,
+        "xref": 590,
+        "sourcePage": 12,
+        "image": "/images/products/torty/tort-pincher.webp",
+        "imageThumb": "/images/products/torty/tort-pincher-thumb.webp"
+      }
+    ]
+  },
+  {
+    "name": "Гастрономія",
+    "slug": "hastronomiia",
+    "items": [
+      {
+        "id": "khot-doh",
+        "name": "Хот - дог",
+        "subtitle": null,
+        "fullName": "Хот - дог",
+        "weight": null,
+        "xref": 591,
+        "sourcePage": 12,
+        "image": "/images/products/hastronomiia/khot-doh.webp",
+        "imageThumb": "/images/products/hastronomiia/khot-doh-thumb.webp"
+      },
+      {
+        "id": "burher-z-kurkoiu",
+        "name": "Бургер з куркою",
+        "subtitle": null,
+        "fullName": "Бургер з куркою",
+        "weight": null,
+        "xref": 592,
+        "sourcePage": 12,
+        "image": "/images/products/hastronomiia/burher-z-kurkoiu.webp",
+        "imageThumb": "/images/products/hastronomiia/burher-z-kurkoiu-thumb.webp"
+      },
+      {
+        "id": "panini-z-kurkoiu",
+        "name": "Паніні з куркою",
+        "subtitle": null,
+        "fullName": "Паніні з куркою",
+        "weight": null,
+        "xref": 593,
+        "sourcePage": 12,
+        "image": "/images/products/hastronomiia/panini-z-kurkoiu.webp",
+        "imageThumb": "/images/products/hastronomiia/panini-z-kurkoiu-thumb.webp"
+      },
+      {
+        "id": "panini-shynka-ta-syr",
+        "name": "Паніні шинка та сир",
+        "subtitle": null,
+        "fullName": "Паніні шинка та сир",
+        "weight": null,
+        "xref": 594,
+        "sourcePage": 12,
+        "image": "/images/products/hastronomiia/panini-shynka-ta-syr.webp",
+        "imageThumb": "/images/products/hastronomiia/panini-shynka-ta-syr-thumb.webp"
+      },
+      {
+        "id": "panini-klasychnyi-z-shynkoiu",
+        "name": "Паніні класичний з шинкою",
+        "subtitle": null,
+        "fullName": "Паніні класичний з шинкою",
+        "weight": null,
+        "xref": 595,
+        "sourcePage": 12,
+        "image": "/images/products/hastronomiia/panini-klasychnyi-z-shynkoiu.webp",
+        "imageThumb": "/images/products/hastronomiia/panini-klasychnyi-z-shynkoiu-thumb.webp"
+      },
+      {
+        "id": "panini-z-kopchenoiu-kurkoiu",
+        "name": "Паніні з копченою куркою",
+        "subtitle": null,
+        "fullName": "Паніні з копченою куркою",
+        "weight": null,
+        "xref": 599,
+        "sourcePage": 12,
+        "image": "/images/products/hastronomiia/panini-z-kopchenoiu-kurkoiu.webp",
+        "imageThumb": "/images/products/hastronomiia/panini-z-kopchenoiu-kurkoiu-thumb.webp"
+      },
+      {
+        "id": "shaurma-z-kurkoiu",
+        "name": "Шаурма з куркою",
+        "subtitle": null,
+        "fullName": "Шаурма з куркою",
+        "weight": null,
+        "xref": 596,
+        "sourcePage": 12,
+        "image": "/images/products/hastronomiia/shaurma-z-kurkoiu.webp",
+        "imageThumb": "/images/products/hastronomiia/shaurma-z-kurkoiu-thumb.webp"
+      },
+      {
+        "id": "salat-shuba",
+        "name": "Салат “Шуба”",
+        "subtitle": null,
+        "fullName": "Салат “Шуба”",
+        "weight": null,
+        "xref": 597,
+        "sourcePage": 12,
+        "image": "/images/products/hastronomiia/salat-shuba.webp",
+        "imageThumb": "/images/products/hastronomiia/salat-shuba-thumb.webp"
+      },
+      {
+        "id": "salat-olivie",
+        "name": "Салат “Олівʼє”",
+        "subtitle": null,
+        "fullName": "Салат “Олівʼє”",
+        "weight": null,
+        "xref": 598,
+        "sourcePage": 12,
+        "image": "/images/products/hastronomiia/salat-olivie.webp",
+        "imageThumb": "/images/products/hastronomiia/salat-olivie-thumb.webp"
+      }
+    ]
+  },
+  {
+    "name": "Соління",
+    "slug": "solinnia",
+    "items": [
+      {
+        "id": "soloni-ohirky",
+        "name": "Солоні огірки",
+        "subtitle": null,
+        "fullName": "Солоні огірки",
+        "weight": null,
+        "xref": 608,
+        "sourcePage": 13,
+        "image": "/images/products/solinnia/soloni-ohirky.webp",
+        "imageThumb": "/images/products/solinnia/soloni-ohirky-thumb.webp"
+      },
+      {
+        "id": "morkva-po-koreiski",
+        "name": "Морква по - корейські",
+        "subtitle": null,
+        "fullName": "Морква по - корейські",
+        "weight": null,
+        "xref": 607,
+        "sourcePage": 13,
+        "image": "/images/products/solinnia/morkva-po-koreiski.webp",
+        "imageThumb": "/images/products/solinnia/morkva-po-koreiski-thumb.webp"
+      },
+      {
+        "id": "kapusta-kvashena",
+        "name": "Капуста квашена",
+        "subtitle": null,
+        "fullName": "Капуста квашена",
+        "weight": null,
+        "xref": 606,
+        "sourcePage": 13,
+        "image": "/images/products/solinnia/kapusta-kvashena.webp",
+        "imageThumb": "/images/products/solinnia/kapusta-kvashena-thumb.webp"
+      },
+      {
+        "id": "kapusta-po-venhersky",
+        "name": "Капуста по - венгерськи",
+        "subtitle": null,
+        "fullName": "Капуста по - венгерськи",
+        "weight": null,
+        "xref": 609,
+        "sourcePage": 13,
+        "image": "/images/products/solinnia/kapusta-po-venhersky.webp",
+        "imageThumb": "/images/products/solinnia/kapusta-po-venhersky-thumb.webp"
+      }
+    ]
+  }
+]

@@ -1,0 +1,128 @@
+---
+const navLinks = [
+  { href: "#catalog", label: "Асортимент" },
+  { href: "#delivery", label: "Доставка" },
+  { href: "#partnership", label: "Партнерам" },
+  { href: "#contacts", label: "Контакти" },
+];
+---
+
+<header
+  id="site-header"
+  class="fixed inset-x-0 top-0 z-50 border-b border-coffee/5 bg-cream/90 backdrop-blur-sm transition-shadow"
+>
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2 sm:px-6 lg:px-8">
+    <a href="#top" class="flex shrink-0 items-center gap-3">
+      <img
+        src={`${import.meta.env.BASE_URL}images/logo/logo-color.webp`}
+        alt="Лизогубівська Хлібопекарня"
+        class="h-14 w-14 object-contain sm:h-16 sm:w-16"
+        width="64"
+        height="64"
+      />
+      <span class="hidden font-display text-xl leading-none text-terracotta sm:block">
+        Лизогубівська<br />
+        <span class="font-sans text-xs font-medium tracking-[0.25em] text-coffee/70 uppercase">Хлібопекарня</span>
+      </span>
+    </a>
+
+    <nav class="hidden items-center gap-7 md:flex">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          class="font-sans text-sm font-medium text-coffee/80 transition-colors hover:text-terracotta"
+        >
+          {link.label}
+        </a>
+      ))}
+    </nav>
+
+    <div class="hidden md:block">
+      <a
+        href="#contacts"
+        class="rounded-full bg-terracotta px-5 py-2.5 font-sans text-sm font-semibold text-cream shadow-sm transition-transform hover:scale-105 hover:shadow-md"
+      >
+        Зв'язатися з нами
+      </a>
+    </div>
+
+    <button
+      id="menu-toggle"
+      type="button"
+      aria-label="Відкрити меню"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+      class="flex h-10 w-10 items-center justify-center rounded-full text-coffee md:hidden"
+    >
+      <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+      <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="hidden h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </div>
+
+  <nav
+    id="mobile-menu"
+    class="hidden max-h-[calc(100vh-4rem)] overflow-y-auto border-t border-coffee/10 bg-cream md:hidden"
+  >
+    <div class="flex flex-col gap-1 px-4 py-4">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          class="mobile-link rounded-lg px-3 py-3 font-sans text-base font-medium text-coffee/85 hover:bg-cream-dark/60"
+        >
+          {link.label}
+        </a>
+      ))}
+      <a
+        href="#contacts"
+        class="mobile-link mt-2 rounded-full bg-terracotta px-5 py-3 text-center font-sans text-base font-semibold text-cream"
+      >
+        Зв'язатися з нами
+      </a>
+    </div>
+  </nav>
+</header>
+
+<script>
+  const toggle = document.getElementById("menu-toggle");
+  const menu = document.getElementById("mobile-menu");
+  const iconOpen = document.getElementById("icon-open");
+  const iconClose = document.getElementById("icon-close");
+
+  function closeMenu() {
+    menu?.classList.add("hidden");
+    iconOpen?.classList.remove("hidden");
+    iconClose?.classList.add("hidden");
+    toggle?.setAttribute("aria-expanded", "false");
+  }
+
+  toggle?.addEventListener("click", () => {
+    const isOpen = !menu?.classList.contains("hidden");
+    if (isOpen) {
+      closeMenu();
+    } else {
+      menu?.classList.remove("hidden");
+      iconOpen?.classList.add("hidden");
+      iconClose?.classList.remove("hidden");
+      toggle?.setAttribute("aria-expanded", "true");
+    }
+  });
+
+  document.querySelectorAll(".mobile-link").forEach((link) => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  const header = document.getElementById("site-header");
+  const onScroll = () => {
+    if (window.scrollY > 8) {
+      header?.classList.add("shadow-md");
+    } else {
+      header?.classList.remove("shadow-md");
+    }
+  };
+  document.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+</script>
